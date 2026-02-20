@@ -3,7 +3,7 @@
 	"package": "net.atlas.dragonfix.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+      "EnderDragonMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

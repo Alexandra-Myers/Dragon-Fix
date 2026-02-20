@@ -3,9 +3,9 @@
 	"id": "dragon_fix",
 	"version": "${version}",
 	"name": "Dragon Fix",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Fixes several issues relating to the Ender Dragon",
 	"authors": [
-		"Me!"
+		"Alexandra"
 	],
 	"contact": {
 		"sources": "https://github.com/Alexandra-Myers/DragonFix"
